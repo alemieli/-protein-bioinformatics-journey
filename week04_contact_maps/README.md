@@ -1,6 +1,6 @@
 # Exercise week 04: Protein Contact Maps & Structural Analysis
 
-This repository contains the code and results for **Exercise 4** of the bioinformatics project. The goal of this exercise is to parse protein PDB structures, extract $C_\alpha$ atom coordinates, compute pairwise Euclidean distance matrices, and generate binary contact maps using **Biopython** and **Matplotlib**.
+This fold contains the code and results for **Exercise 4** of the bioinformatics project. The goal of this exercise is to parse protein PDB structures, extract $C_\alpha$ atom coordinates, compute pairwise Euclidean distance matrices, and generate binary contact maps using **Biopython** and **Matplotlib**.
 
 ---
 
